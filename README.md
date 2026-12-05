@@ -1,6 +1,8 @@
-# Hi, I'm Devanarayanan A 👋 (Founder @ D 5 Tech)
+# Hi, I'm Devanarayanan A 👋 (Founder @ D5 Tech / D 5 Tech)
 
-I'm **Devanarayanan A**, a Robotics & Automation Engineering student at **KMEA Engineering College** (Kochi, Kerala, India), embedded systems & hardware-software engineer, and tech creator behind **[D 5 Tech](https://www.youtube.com/@D5Tech)** (100K+ subscribers on YouTube).
+I'm **Devanarayanan A** *(also searched as Devanarayanan, Devenarayana A, DV, and Dev)* — a Robotics & Automation Engineering student at **KMEA Engineering College** (Kochi, Kerala, India), embedded systems & software engineer, and tech creator behind **[D5 Tech (D 5 Tech / D5Tech)](https://www.youtube.com/@D5Tech)** (100K+ subscribers on YouTube).
+
+🌐 **Official Portfolio & All 57 Verified Milestones:** **[about-devanarayanan-a.vercel.app](https://about-devanarayanan-a.vercel.app/)**
 
 ---
 
@@ -20,6 +22,7 @@ I'm **Devanarayanan A**, a Robotics & Automation Engineering student at **KMEA E
 
 ### 🚀 National & State Innovation Wins
 - **1st Prize Winner (₹50,000 Cash Prize) & AI Summit Invitee** – *Industry Innovation Challenge (24-Hr Hackathon)*, Dr. Moopen's AI & Robotics Centre (MARC), Malappuram (Jan–Feb 2026)
+- **1st Prize Winner (₹10,000 Cash Prize) – Gesture Robot Competition** – *InduCore 2025*, Goose Industrial Solutions
 - **State-Level Winner & HCL TechBee Invitee** – *Young Innovators Programme (YIP 6.0)*, K-DISC, Govt. of Kerala (Top 180 / 1,390 Teams | 2025)
 - **National Finalist & Exhibition at IIT Madras** – *PALS innoWAH! 2024–25* & *PALS Residential Student Workshop (RSW) Batch 1*, IIT Madras (2025)
 - **National Finalist (Vision-Based AUV)** – *AQUAVISION 2025*, IEEE OES, IIT Madras (Team HydroBots | Mar 2025)
@@ -39,15 +42,16 @@ I'm **Devanarayanan A**, a Robotics & Automation Engineering student at **KMEA E
 ---
 
 ### 🛠️ Core Tech Stack
-- **Robotics & Autonomy:** ROS 2 (Humble), Gazebo, Autonomous Navigation, Computer Vision (OpenCV)
+- **Robotics & Autonomy:** ROS 2 (Humble / Jazzy), Gazebo, Autonomous Navigation, Computer Vision (OpenCV)
 - **Embedded & Hardware:** ESP32, Arduino, Raspberry Pi 5, STM32, Custom PCB Design (KiCad)
 - **CAD & Mechanical:** Fusion 360, Parametric 3D Printing
-- **Software & Mobile:** Python, C/C++, Kotlin (Android)
+- **Software & Mobile:** Python, C/C++, React, Kotlin (Android)
 
 ---
 
-### 🔗 Connect with Devanarayanan A
-- 📺 **YouTube (100K+):** [D 5 Tech](https://www.youtube.com/@D5Tech)
-- 💼 **LinkedIn:** [Add your LinkedIn URL here]
+### 🔗 Connect with Devanarayanan A (D5 Tech)
+- 🌐 **Website / Portfolio:** [about-devanarayanan-a.vercel.app](https://about-devanarayanan-a.vercel.app/)
+- 📺 **YouTube (100K+):** [D5 Tech / D 5 Tech (@D5Tech)](https://www.youtube.com/@D5Tech)
+- 💼 **LinkedIn:** [linkedin.com/in/devanarayanan-a-d5tech](https://www.linkedin.com/in/devanarayanan-a-d5tech/)
 - 📸 **Instagram:** [@d5tech](https://www.instagram.com/d5tech/)
 - 📧 **Email:** devanarayanandtech@gmail.com
